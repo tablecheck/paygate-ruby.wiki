@@ -1,5 +1,3 @@
-# Update Bin Numbers of Korean domestic cards
-
 ## 1. Download the list
 
 You can download the xlsx file containing the list of bin numbers from [here](https://ksnet.co.kr/Bbs/Details/?id=2478&ci=NOTICE&c=NOTICE&f=ALL&q=bin).
